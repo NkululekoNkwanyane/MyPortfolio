@@ -146,4 +146,11 @@
         window.addEventListener('scroll', update, { passive: true });
         update();
 
-        btn.addEventListener
+        btn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: prefersReducedMotion ? 'auto' : 'smooth'
+            });
+        });
+    }
+})();
